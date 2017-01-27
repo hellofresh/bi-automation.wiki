@@ -16,7 +16,7 @@ This tool relies on your public key to get access to the servers. For that reaso
 1. Generates a Task Id
 2. Connects to the origin server and creates a folder in your user directory in that machine, usually something like `~/.transfer/393109a6-e4a0-11e6-9212-a45e60c4dd97`
 3. Copies the data from the path you specified to your user folder we created in step 2
-4. Using SCP downloads the data to your machine in a folder called /transfer_data/393109a6-e4a0-11e6-9212-a45e60c4dd97/
+4. Using SCP downloads the data to your machine in a folder called `/transfer_data/393109a6-e4a0-11e6-9212-a45e60c4dd97/`
 5. Connects to the target server and creates a folder in your user directory, that is the directory we are going to push the data
 6. Via SCP push the data to the folder we created in step 5
 7. Moves the content from step 6 to final destination
