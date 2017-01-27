@@ -6,7 +6,7 @@ This tool relies on your public key to get access to the servers. For that reaso
 
 ### Parameters
 
-- *--origin-server*: From which server we want to pull data
-- *--origin-path*: Path of the data we want to pull
-- *--target-server*: To which server we want to push the data
-- *--target-path*: To which path we want to push this data
+- **--origin-server**: From which server we want to pull data
+- **--origin-path**: Path of the data we want to pull
+- **--target-server**: To which server we want to push the data
+- **--target-path**: To which path we want to push this data
