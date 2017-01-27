@@ -21,3 +21,8 @@ This tool relies on your public key to get access to the servers. For that reaso
 6. Via SCP push the data to the folder we created in step 5
 7. Moves the content from step 6 to final destination
 8. In the previous step we had to do sudo, for that reason you should press enter to finalize the task
+
+### Next steps
+
+- Given the Task Id do not download the data and just push it to target server
+- Give some help cleaning around some old tasks
