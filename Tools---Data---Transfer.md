@@ -27,4 +27,4 @@ This tool relies on your public key to get access to the servers. For that reaso
 ### Next steps
 
 - [ ] Given the Task Id do not download the data and just push it to target server
-- [ ] Give some help cleaning around some old tasks
+- [x] Give some help cleaning around some old tasks
