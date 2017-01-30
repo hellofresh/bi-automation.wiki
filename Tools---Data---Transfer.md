@@ -10,6 +10,7 @@ This tool relies on your public key to get access to the servers. For that reaso
 - **--origin-path**: Path of the data we want to pull
 - **--target-server**: To which server we want to push the data
 - **--target-path**: To which path we want to push this data
+- **--username**: Useful when your OS username is different than the SSH one
 
 ### How it works
 
